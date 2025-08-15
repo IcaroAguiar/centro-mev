@@ -10,6 +10,7 @@ interface ButtonProps {
   className?: string;
   disabled?: boolean;
   type?: 'button' | 'submit' | 'reset';
+  style?: React.CSSProperties;
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -19,7 +20,8 @@ const Button: React.FC<ButtonProps> = ({
   size = 'md',
   className = '',
   disabled = false,
-  type = 'button'
+  type = 'button',
+  style
 }) => {
   const baseClasses = 'font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2';
   
@@ -27,7 +29,7 @@ const Button: React.FC<ButtonProps> = ({
     primary: 'bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500',
     secondary: 'bg-gray-600 text-white hover:bg-gray-700 focus:ring-gray-500',
     outline: 'border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white focus:ring-blue-500',
-    'outline-light': 'border-2 border-white text-white hover:bg-white hover:text-blue-600 focus:ring-white'
+    'outline-light': 'border-2 border-white text-white hover:bg-white hover:text-gray-800 focus:ring-white'
   };
 
   const sizeClasses = {
@@ -46,6 +48,7 @@ const Button: React.FC<ButtonProps> = ({
       onClick={onClick}
       disabled={disabled}
       className={classes}
+      style={style}
     >
       {children}
     </button>

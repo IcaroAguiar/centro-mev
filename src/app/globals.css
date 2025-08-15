@@ -3,6 +3,11 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  
+  /* Cores do Centro MEV extraídas do logo oficial */
+  --centromev-blue: #3B4A8C;    /* Azul primário do logo */
+  --centromev-green: #00A651;   /* Verde secundário do logo */
+  --centromev-white: #ffffff;   /* Branco do fundo */
 }
 
 @theme inline {
