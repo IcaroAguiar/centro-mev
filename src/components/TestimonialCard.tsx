@@ -45,7 +45,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({ testimonial }) => {
       </div>
       
       <blockquote className="text-gray-700 italic">
-        "{testimonial.text}"
+        &ldquo;{testimonial.text}&rdquo;
       </blockquote>
     </div>
   );
