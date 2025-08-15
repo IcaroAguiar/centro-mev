@@ -34,180 +34,128 @@ export interface FAQ {
   answer: string;
 }
 
-// Dados mock dos cursos
+// CURSOS VETERINÁRIOS - PLACEHOLDERS
+// ⚠️ ATENÇÃO: Dados abaixo são EXEMPLOS para demonstração da interface
+// Para obter informações reais sobre cursos, entre em contato via WhatsApp: +55 75 9 8113-5587
 export const courses: Course[] = [
   {
     id: 1,
-    title: "Mecânica Básica de Automóveis",
-    description: "Aprenda os fundamentos da mecânica automotiva com foco em manutenção preventiva e diagnóstico de problemas comuns.",
-    duration: "40 horas",
-    price: "R$ 899,00",
-    imageUrl: "/images/mecanica-basica.jpg",
-    category: "Mecânica",
-    level: "Iniciante"
+    title: "[Curso de Exemplo] Clínica Veterinária",
+    description: "Placeholder - Entre em contato para informações sobre cursos reais de capacitação veterinária oferecidos pelo Centro MEV.",
+    duration: "A confirmar",
+    price: "A consultar",
+    imageUrl: "/images/curso-placeholder-1.jpg",
+    category: "Capacitação",
+    level: "A definir"
   },
   {
     id: 2,
-    title: "Eletrônica Automotiva Avançada",
-    description: "Domine os sistemas eletrônicos modernos dos veículos, incluindo injeção eletrônica e diagnóstico computadorizado.",
-    duration: "60 horas",
-    price: "R$ 1.299,00",
-    imageUrl: "/images/eletronica-automotiva.jpg",
-    category: "Eletrônica",
-    level: "Avançado"
+    title: "[Curso de Exemplo] Medicina Veterinária",
+    description: "Placeholder - Entre em contato para informações sobre cursos reais de capacitação veterinária oferecidos pelo Centro MEV.",
+    duration: "A confirmar",
+    price: "A consultar",
+    imageUrl: "/images/curso-placeholder-2.jpg",
+    category: "Capacitação",
+    level: "A definir"
   },
   {
     id: 3,
-    title: "Soldagem e Funilaria Automotiva",
-    description: "Técnicas profissionais de soldagem e reparo de carroceria para restauração e manutenção veicular.",
-    duration: "50 horas",
-    price: "R$ 1.099,00",
-    imageUrl: "/images/soldagem-funilaria.jpg",
-    category: "Soldagem",
-    level: "Intermediário"
-  },
-  {
-    id: 4,
-    title: "Suspensão e Direção",
-    description: "Especialização em sistemas de suspensão, direção e alinhamento para máximo conforto e segurança.",
-    duration: "35 horas",
-    price: "R$ 799,00",
-    imageUrl: "/images/suspensao-direcao.jpg",
-    category: "Mecânica",
-    level: "Intermediário"
-  },
-  {
-    id: 5,
-    title: "Motor e Transmissão",
-    description: "Curso completo sobre motor de combustão interna e sistemas de transmissão manual e automática.",
-    duration: "70 horas",
-    price: "R$ 1.499,00",
-    imageUrl: "/images/motor-transmissao.jpg",
-    category: "Mecânica",
-    level: "Avançado"
-  },
-  {
-    id: 6,
-    title: "Ar Condicionado Automotivo",
-    description: "Instalação, manutenção e reparo de sistemas de climatização veicular com foco em eficiência energética.",
-    duration: "30 horas",
-    price: "R$ 699,00",
-    imageUrl: "/images/ar-condicionado.jpg",
-    category: "Climatização",
-    level: "Iniciante"
+    title: "[Curso de Exemplo] Especialização Veterinária",
+    description: "Placeholder - Entre em contato para informações sobre cursos reais de capacitação veterinária oferecidos pelo Centro MEV.",
+    duration: "A confirmar",
+    price: "A consultar",
+    imageUrl: "/images/curso-placeholder-3.jpg",
+    category: "Capacitação",
+    level: "A definir"
   }
 ];
 
-// Dados mock dos depoimentos
+// DEPOIMENTOS - PLACEHOLDERS
+// ⚠️ ATENÇÃO: Depoimentos abaixo são EXEMPLOS para demonstração da interface
+// Para obter depoimentos reais, entre em contato via WhatsApp: +55 75 9 8113-5587
 export const testimonials: Testimonial[] = [
   {
     id: 1,
-    studentName: "Carlos Silva",
-    text: "O curso de mecânica básica mudou minha vida. Hoje trabalho em uma oficina renomada e já estou planejando abrir meu próprio negócio!",
-    imageUrl: "/images/student-carlos.jpg",
-    course: "Mecânica Básica de Automóveis",
+    studentName: "Veterinário(a) Participante",
+    text: "Depoimento placeholder - Entre em contato com o Centro MEV para conhecer feedback real de profissionais que participaram dos cursos de capacitação.",
+    imageUrl: "/images/testimonial-placeholder-1.jpg",
+    course: "Curso de Capacitação",
     rating: 5
   },
   {
     id: 2,
-    studentName: "Maria Santos",
-    text: "As aulas práticas e a qualidade dos equipamentos do Centro MEV são excepcionais. Recomendo para quem quer uma formação sólida.",
-    imageUrl: "/images/student-maria.jpg",
-    course: "Eletrônica Automotiva Avançada",
-    rating: 5
-  },
-  {
-    id: 3,
-    studentName: "João Oliveira",
-    text: "Professores experientes e método de ensino muito eficaz. Em poucos meses já estava aplicando o conhecimento no mercado de trabalho.",
-    imageUrl: "/images/student-joao.jpg",
-    course: "Soldagem e Funilaria Automotiva",
-    rating: 5
-  },
-  {
-    id: 4,
-    studentName: "Ana Paula",
-    text: "O investimento no curso se pagou rapidamente. A demanda por profissionais qualificados é alta e o Centro MEV me preparou muito bem.",
-    imageUrl: "/images/student-ana.jpg",
-    course: "Suspensão e Direção",
+    studentName: "Graduando(a) em Medicina Veterinária",
+    text: "Depoimento placeholder - Entre em contato com o Centro MEV para conhecer feedback real de estudantes que participaram dos cursos.",
+    imageUrl: "/images/testimonial-placeholder-2.jpg",
+    course: "Curso de Capacitação",
     rating: 5
   }
 ];
 
-// Dados mock dos instrutores
+// INSTRUTORES - PLACEHOLDERS
+// ⚠️ ATENÇÃO: Informações abaixo são EXEMPLOS para demonstração da interface
+// Para conhecer o corpo docente real, entre em contato via WhatsApp: +55 75 9 8113-5587
 export const instructors: Instructor[] = [
   {
     id: 1,
-    name: "Roberto Machado",
-    title: "Instrutor Sênior de Mecânica",
-    bio: "25 anos de experiência em mecânica automotiva, especialista em motores diesel e gasolina.",
-    imageUrl: "/images/instructor-roberto.jpg",
-    specialties: ["Motores", "Transmissão", "Diagnóstico"]
-  },
-  {
-    id: 2,
-    name: "Pedro Almeida",
-    title: "Especialista em Eletrônica Automotiva",
-    bio: "Engenheiro eletrônico com 15 anos de experiência em sistemas automotivos modernos.",
-    imageUrl: "/images/instructor-pedro.jpg",
-    specialties: ["Injeção Eletrônica", "Diagnóstico Computadorizado", "ECU"]
-  },
-  {
-    id: 3,
-    name: "Miguel Ferreira",
-    title: "Mestre em Soldagem",
-    bio: "Soldador certificado internacional, especialista em técnicas de soldagem automotiva e industrial.",
-    imageUrl: "/images/instructor-miguel.jpg",
-    specialties: ["Soldagem MIG/MAG", "Soldagem TIG", "Funilaria"]
+    name: "Equipe de Instrutores Qualificados",
+    title: "Médicos Veterinários Especialistas",
+    bio: "O Centro MEV conta com uma equipe de profissionais qualificados. Entre em contato para conhecer nosso corpo docente.",
+    imageUrl: "/images/instructor-placeholder.jpg",
+    specialties: ["Medicina Veterinária", "Capacitação Profissional"]
   }
 ];
 
-// Dados mock das perguntas frequentes
+// PERGUNTAS FREQUENTES - INFORMAÇÕES GERAIS
+// ⚠️ Informações gerais baseadas no perfil real. Para detalhes específicos, contate: +55 75 9 8113-5587
 export const faqs: FAQ[] = [
   {
     id: 1,
-    question: "Qual é a duração dos cursos?",
-    answer: "Os cursos variam de 30 a 70 horas, dependendo da complexidade e do nível de especialização. Todos são estruturados para oferecer tanto teoria quanto prática intensiva."
+    question: "Quem pode participar dos cursos?",
+    answer: "Os cursos do Centro MEV são direcionados para médicos veterinários formados e graduandos em Medicina Veterinária. Entre em contato para saber sobre pré-requisitos específicos."
   },
   {
     id: 2,
-    question: "Preciso ter experiência prévia?",
-    answer: "Não! Oferecemos cursos para todos os níveis, desde iniciantes sem experiência até profissionais que querem se especializar em áreas específicas."
+    question: "Onde fica o Centro MEV?",
+    answer: "Estamos localizados em Feira de Santana - BA. Entre em contato via WhatsApp +55 75 9 8113-5587 para informações sobre endereço e localização."
   },
   {
     id: 3,
-    question: "Os cursos oferecem certificado?",
-    answer: "Sim, todos os cursos emitem certificado de conclusão reconhecido pelo mercado, válido em todo território nacional."
+    question: "Como posso obter mais informações sobre os cursos?",
+    answer: "Entre em contato conosco pelo WhatsApp +55 75 9 8113-5587 ou nos siga no Instagram @centromev para informações atualizadas sobre cursos e capacitações."
   },
   {
     id: 4,
-    question: "Qual é a infraestrutura da escola?",
-    answer: "Contamos com oficinas totalmente equipadas, ferramentas profissionais, veículos para prática e laboratórios de eletrônica automotiva de última geração."
+    question: "Os cursos oferecem certificado?",
+    answer: "Para informações sobre certificação e validade dos cursos, entre em contato diretamente conosco. Teremos prazer em esclarecer todas as suas dúvidas."
   },
   {
     id: 5,
-    question: "Há suporte para colocação no mercado?",
-    answer: "Sim! Temos parcerias com oficinas e concessionárias da região. Nossos alunos têm acesso a um programa de indicação para oportunidades de trabalho."
-  },
-  {
-    id: 6,
-    question: "Posso parcelar o pagamento?",
-    answer: "Sim, oferecemos diversas opções de pagamento, incluindo parcelamento em até 12x no cartão de crédito e descontos para pagamento à vista."
+    question: "Qual o investimento para participar?",
+    answer: "Os valores dos cursos variam conforme o tipo de capacitação. Entre em contato via WhatsApp para informações sobre preços e formas de pagamento."
   }
 ];
 
-// Dados da empresa
+// DADOS DA EMPRESA - INFORMAÇÕES REAIS VERIFICADAS
+// ✅ Informações extraídas do perfil oficial do Instagram @centromev
 export const companyInfo = {
-  name: "Centro MEV",
-  tagline: "Mecânica • Eletrônica • Veículos",
-  description: "Há mais de 15 anos formando profissionais qualificados para o mercado automotivo brasileiro.",
-  address: "Rua das Oficinas, 123 - Centro Automotivo",
-  city: "São Paulo - SP",
-  phone: "(11) 99999-9999",
-  email: "contato@centromev.com.br",
+  name: "CENTROMEV - Cursos Veterinários", // Real - extraído do Instagram
+  tagline: "Cursos de Capacitação para Médicos Veterinários e Graduandos", // Real - bio do Instagram
+  description: "Cursos de Capacitação para Médicos Veterinários e Graduandos em Medicina Veterinária", // Real - bio completa
+  address: "Feira de Santana", // Real - extraído do Instagram
+  city: "Feira de Santana - BA", // Real - confirmado
+  phone: "+55 75 9 8113-5587", // Real - verificado no Linktree
+  email: "contato@centromev.com.br", // Placeholder - email não confirmado
   social: {
-    facebook: "https://facebook.com/centromev",
-    instagram: "https://instagram.com/centromev",
-    youtube: "https://youtube.com/centromev"
+    instagram: "https://instagram.com/centromev", // Real - confirmado
+    linktree: "https://linktr.ee/centromev", // Real - extraído do bio
+    facebook: "https://facebook.com/centromev", // Placeholder - não confirmado
+    youtube: "https://youtube.com/centromev" // Placeholder - não confirmado
+  },
+  // Dados verificados do Instagram
+  verified: {
+    followers: "3076+", // Real - extraído
+    isBusinessAccount: true, // Real - confirmado
+    category: "Digital creator" // Real - extraído
   }
 };

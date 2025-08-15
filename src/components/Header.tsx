@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { companyInfo } from '@/lib/data';
 import Button from './Button';
 
@@ -27,11 +28,22 @@ const Header: React.FC = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link href="/" className="flex items-center">
-              <div className="text-2xl font-bold text-blue-600">
-                {companyInfo.name}
+              <div className="relative w-12 h-12 mr-3">
+                <Image
+                  src="/images/centro-mev-logo.jpg"
+                  alt="Centro MEV - Logo"
+                  fill
+                  className="rounded-full object-cover"
+                  priority
+                />
               </div>
-              <div className="ml-2 text-sm text-gray-600 hidden sm:block">
-                {companyInfo.tagline}
+              <div>
+                <div className="text-xl font-bold text-blue-600">
+                  {companyInfo.name}
+                </div>
+                <div className="text-xs text-gray-600 hidden sm:block">
+                  {companyInfo.tagline}
+                </div>
               </div>
             </Link>
           </div>

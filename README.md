@@ -1,6 +1,6 @@
 # Centro MEV - Landing Page
 
-Uma landing page moderna e responsiva para o Centro MEV (Mecânica • Eletrônica • Veículos), desenvolvida com Next.js, TypeScript e Tailwind CSS.
+Uma landing page moderna e responsiva para o Centro MEV - Cursos de Capacitação Veterinária, desenvolvida com Next.js, TypeScript e Tailwind CSS.
 
 ## 🚀 Funcionalidades
 
@@ -14,10 +14,10 @@ Uma landing page moderna e responsiva para o Centro MEV (Mecânica • Eletrôni
 
 1. **Hero Section**: Apresentação principal com call-to-action
 2. **Sobre**: Benefícios e diferenciais do Centro MEV
-3. **Cursos**: Grid de cursos com informações detalhadas
-4. **Depoimentos**: Feedback de alunos reais
-5. **FAQ**: Perguntas frequentes
-6. **Contato**: Formas de entrar em contato
+3. **Cursos**: Grid de cursos veterinários com informações detalhadas
+4. **Depoimentos**: Feedback de médicos veterinários
+5. **FAQ**: Perguntas frequentes sobre os cursos
+6. **Contato**: Formas de entrar em contato (WhatsApp, Instagram)
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -80,11 +80,12 @@ npm run lint       # Verificação de código
 ## 🎨 Customização
 
 ### Dados do Negócio
-Edite o arquivo `src/lib/data.ts` para personalizar:
-- Informações da empresa
-- Cursos oferecidos
-- Depoimentos de clientes
-- Perguntas frequentes
+O arquivo `src/lib/data.ts` contém:
+- ✅ **Informações reais** da empresa veterinária (extraídas do Instagram @centromev)
+- ⚠️ **Placeholders** para cursos, depoimentos e instrutores
+- ℹ️ **FAQ genérico** baseado nas informações disponíveis
+
+**Para obter dados reais:** Entre em contato via WhatsApp +55 75 9 8113-5587
 
 ### Estilo Visual
 - **Cores**: Personalize no `tailwind.config.js`
@@ -93,9 +94,9 @@ Edite o arquivo `src/lib/data.ts` para personalizar:
 
 ### Imagens
 Substitua os placeholders em `public/images/` pelas imagens reais:
-- Fotos dos cursos
-- Fotos dos estudantes/depoimentos
-- Logotipo da empresa
+- Fotos dos cursos veterinários
+- Fotos dos médicos veterinários (depoimentos)
+- Logotipo do Centro MEV
 
 ## 🔄 Migração para Dados Dinâmicos
 
@@ -130,4 +131,4 @@ Este projeto foi desenvolvido para fins demonstrativos e educacionais.
 
 ---
 
-**Desenvolvido com ❤️ para o Centro MEV**
+**Desenvolvido com ❤️ para o Centro MEV - Cursos de Capacitação Veterinária**

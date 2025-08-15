@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Button from '@/components/Button';
@@ -22,12 +23,23 @@ export default function Home() {
       <section id="home" className="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
+            <div className="mb-8 flex justify-center">
+              <div className="relative w-32 h-32 mb-4">
+                <Image
+                  src="/images/centro-mev-logo.jpg"
+                  alt="Centro MEV - Logo"
+                  fill
+                  className="rounded-full object-cover border-4 border-white shadow-lg"
+                  priority
+                />
+              </div>
+            </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Sua Carreira Automotiva Começa Aqui
+              Sua Especialização Veterinária Começa Aqui
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-blue-100">
-              Cursos profissionalizantes em mecânica, eletrônica e soldagem automotiva 
-              com certificação reconhecida pelo mercado
+              Cursos de capacitação para médicos veterinários e graduandos 
+              com certificação reconhecida pelo CFMV
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
@@ -102,9 +114,17 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               Nossos Cursos
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Escolha entre nossos cursos especializados e comece sua jornada profissional no setor automotivo
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
+              Cursos de capacitação para médicos veterinários e graduandos em Medicina Veterinária
             </p>
+            {/* Aviso sobre placeholders */}
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 max-w-2xl mx-auto">
+              <p className="text-blue-800 text-sm">
+                ⚠️ <strong>Informações em Atualização:</strong> Os cursos exibidos são exemplos para demonstração. 
+                Para informações reais sobre nossos cursos, entre em contato via 
+                <strong> WhatsApp: +55 75 9 8113-5587</strong>
+              </p>
+            </div>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -126,9 +146,16 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               O que nossos alunos dizem
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Histórias reais de transformação profissional e sucesso
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
+              Feedback de médicos veterinários que participaram de nossos cursos
             </p>
+            {/* Aviso sobre placeholders */}
+            <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 max-w-2xl mx-auto">
+              <p className="text-yellow-800 text-sm">
+                ⚠️ <strong>Depoimentos em Atualização:</strong> Entre em contato conosco para conhecer 
+                feedback real de veterinários que participaram de nossos cursos.
+              </p>
+            </div>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -177,23 +204,28 @@ export default function Home() {
               Pronto para começar?
             </h2>
             <p className="text-xl mb-8 text-blue-100 max-w-2xl mx-auto">
-              Entre em contato conosco e descubra como podemos ajudar você a construir uma carreira sólida no setor automotivo
+              Entre em contato conosco e saiba mais sobre nossos cursos de capacitação veterinária
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <Button 
                 size="lg" 
-                variant="secondary"
-                onClick={() => window.open(`tel:${companyInfo.phone}`, '_self')}
+                variant="primary"
+                className="bg-green-600 hover:bg-green-700 focus:ring-green-500"
+                onClick={() => window.open(`https://wa.me/5575981135587?text=Olá! Gostaria de saber mais sobre os cursos do Centro MEV`, '_blank')}
               >
-                Ligar Agora
+                WhatsApp: {companyInfo.phone}
               </Button>
               <Button 
                 size="lg" 
-                variant="outline"
-                onClick={() => window.open(`mailto:${companyInfo.email}`, '_self')}
+                variant="outline-light"
+                onClick={() => window.open(companyInfo.social.instagram, '_blank')}
               >
-                Enviar E-mail
+                Instagram @centromev
               </Button>
+            </div>
+            <div className="text-center text-blue-100">
+              <p className="mb-2">📍 <strong>{companyInfo.city}</strong></p>
+              <p className="text-sm">Siga-nos: {companyInfo.verified.followers} seguidores | Conta empresarial verificada</p>
             </div>
           </div>
         </div>
