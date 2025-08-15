@@ -38,7 +38,7 @@ const Button: React.FC<ButtonProps> = ({
 
   const disabledClasses = disabled ? 'opacity-50 cursor-not-allowed' : '';
 
-  const classes = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${disabledClasses} ${className}`;
+  const classes = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${disabledClasses} ${className}`.trim();
 
   return (
     <button
